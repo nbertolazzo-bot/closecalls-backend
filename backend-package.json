@@ -1,0 +1,13 @@
+{
+  "name": "closecalls-ai-backend",
+  "version": "1.0.0",
+  "description": "CloseCalls AI — Backend proxy seguro para API Anthropic",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vercel": "^35.0.0"
+  }
+}
